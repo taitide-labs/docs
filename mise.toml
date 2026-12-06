@@ -1,8 +1,8 @@
 #:schema https://mise.jdx.dev/schema/mise.json
 
 [tools]
-hk = "2.12"
-rumdl = "0.3.3"
+hk = "2.14.0"
+rumdl = "0.3.9"
 lychee = "0.24.2"
 typos = "1"
 gitleaks = "8"
